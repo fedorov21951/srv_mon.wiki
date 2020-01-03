@@ -1,0 +1,1 @@
+srv_mon is an python application which monitors state of linux servers. Settings and servers are set in the yaml config file.
